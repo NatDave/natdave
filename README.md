@@ -2,8 +2,6 @@
 
 # Nathan David Obeng-Amoako
 
-Everybody calls me NatDave. I make transportation systems work better!
-
 PhD Candidate in Transportation Engineering · Northeastern University · Boston, MA
 
 [![Website](https://img.shields.io/badge/Website-natdave.github.io-0b63ce?style=flat-square&logo=googlechrome&logoColor=white)](https://natdave.github.io) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=KMzP4zEAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-natdave-0A66C2?style=flat-square&logoColor=white)](https://linkedin.com/in/natdave) [![CV](https://img.shields.io/badge/CV-PDF-344054?style=flat-square&logo=readthedocs&logoColor=white)](https://natdave.github.io/files/NatDaveCV.pdf)
